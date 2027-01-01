@@ -1,0 +1,25 @@
+/* الواجهة الجديدة — احذف سطرها من index.html للرجوع للقديمة */
+:root{--bg:#14121a;--card:#201d29;--line:#342f42;--txt:#f7f3ea;--mut:#b3acbf;--a1:#ff6a4d;--a2:#ffc04d}
+body{background-image:radial-gradient(800px 420px at 50% -15%,rgba(255,106,77,.22),transparent)}
+header{background:rgba(20,18,26,.94)}
+.card{border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.btn{border-radius:999px}
+.btn:not(.ghost),.nv.act{background:linear-gradient(135deg,#ff6a4d,#ff9a3d)!important;color:#1b1014!important}
+.nv{border-radius:999px}
+h2{border-inline-start:5px solid var(--a1);padding-inline-start:12px}
+@media (max-width:600px){
+ header{backdrop-filter:none!important}
+ .gmain{position:fixed!important;bottom:0;left:0;right:0;z-index:60;flex-wrap:nowrap!important;justify-content:space-around!important;background:#1b1823;border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));margin:0!important}
+ .gmain .nv{font-size:11px!important;padding:8px 6px!important;white-space:nowrap}
+ body{padding-bottom:76px}
+}
+#tourBtn{margin-bottom:10px}
+#tour{position:fixed;inset:0;z-index:710;display:grid;place-items:center;background:rgba(8,7,12,.88);padding:16px}
+#tour .card{width:min(440px,100%);text-align:center;background:var(--card)}
+#tour iframe{width:100%;aspect-ratio:16/9;border:0}
+#tour .ti{font-size:74px;animation:tourPop 1.8s ease-in-out infinite}
+#tour .ctl{justify-content:center}
+#tour .bar{display:flex;gap:5px;margin-top:14px}#tour .bar i{flex:1;height:5px;border-radius:5px;background:var(--line);overflow:hidden}
+#tour .bar .done{background:var(--a2)}#tour .bar .on{background:linear-gradient(var(--a2),var(--a2)) no-repeat right/0 100% var(--line);animation:tourFill 6s linear forwards}
+@keyframes tourFill{to{background-size:100% 100%}}
+@keyframes tourPop{50%{transform:scale(1.15) translateY(-6px)}}

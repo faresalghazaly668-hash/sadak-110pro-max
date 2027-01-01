@@ -1,0 +1,28 @@
+/* صفحة مسار التمارين */
+.expath{margin:16px 0}
+.expath .exrow{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.expath .exstats{display:flex;gap:8px;flex-wrap:wrap}
+.expath .bar{margin:14px 0 8px}
+.exlevels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
+.exlv{border:1px solid var(--line);background:rgba(255,255,255,.035);color:inherit;border-radius:14px;padding:12px 14px;text-align:start;cursor:pointer;font-family:inherit;min-width:0;transition:border-color .2s,box-shadow .2s}
+.exlv b{display:block;font-size:15px}
+.exlv small{display:block;margin-top:3px;color:var(--mut);font-size:12px}
+.exlv.act{border-color:var(--a1);box-shadow:0 0 0 1px var(--a1) inset}
+.exlv.lock{opacity:.6}
+.exlv:focus-visible{outline:2px solid var(--a1);outline-offset:2px}
+.exnext{margin-bottom:18px;border-color:rgba(0,212,255,.45)}
+.exnext .exrow{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.exnext h3{margin:8px 0 4px}
+.exstars{letter-spacing:2px;color:#ffb454;font-size:15px;white-space:nowrap}
+.exstars i{font-style:normal;opacity:.3}
+.exnum{font-weight:800;color:var(--mut);font-size:12px}
+.excard.done{border-color:rgba(45,212,167,.4)}
+.exsub{margin:26px 0 12px}
+@media(max-width:640px){.exlevels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* الشهادة تظهر فوق كل النوافذ (كانت تُعرض في آخر الصفحة بسبب قاعدة body>*) */
+body>#cert{position:fixed!important;inset:0;z-index:720!important}
+.exnum{white-space:nowrap}
+.excard .row{flex-wrap:wrap}
+/* صفحة الشهادات: الأقسام تحت بعضها بعرض الصفحة */
+#certList{display:block}
+#certList>h3{margin-top:22px}

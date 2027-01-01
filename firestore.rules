@@ -1,0 +1,42 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signed() { return request.auth != null; }
+    function game(c) { return get(/databases/$(database)/documents/matches/$(c)).data; }
+    function score(c, u) { return get(/databases/$(database)/documents/matches/$(c)/scores/$(u)).data.score; }
+
+    match /matches/{c} {
+      allow get: if signed();
+      allow create: if signed() && request.resource.data.keys().hasOnly(['topic','p1','p2'])
+        && request.resource.data.p1 == request.auth.uid && request.resource.data.p2 == '';
+      allow update: if signed() && resource.data.p2 == '' && resource.data.p1 != request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['p2'])
+        && request.resource.data.p2 == request.auth.uid;
+
+      match /scores/{u} {
+        allow read: if signed();
+        allow create: if signed() && u == request.auth.uid
+          && (game(c).p1 == u || game(c).p2 == u)
+          && request.resource.data.keys().hasOnly(['name','score'])
+          && request.resource.data.name is string && request.resource.data.name.size() <= 20
+          && request.resource.data.score is int
+          && request.resource.data.score >= 0 && request.resource.data.score <= 100;
+      }
+    }
+
+    match /users/{u} {
+      allow read, write: if signed() && request.auth.uid == u;
+    }
+
+    match /wins/{c} {
+      allow read: if signed();
+      allow delete: if signed() && resource.data.uid == request.auth.uid;
+      allow create: if signed() && request.resource.data.keys().hasOnly(['uid','name','at'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.at == request.time
+        && request.resource.data.name is string && request.resource.data.name.size() <= 20
+        && (game(c).p1 == request.auth.uid || game(c).p2 == request.auth.uid)
+        && score(c, request.auth.uid) > score(c, game(c).p1 == request.auth.uid ? game(c).p2 : game(c).p1);
+    }
+  }
+}

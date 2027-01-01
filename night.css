@@ -1,0 +1,37 @@
+/* الهوية الجديدة: أسود + برتقالي + لمسة لبني. احذف سطرها من index.html للرجوع */
+:root{--bg:#000;--card:#0e0e0e;--line:#262626;--txt:#fff;--mut:#adadad;--a1:#ff7a1a;--a2:#8fd8f5}
+html,body{background:#000!important}
+body{background-image:radial-gradient(700px 380px at 80% 0,rgba(255,122,26,.13),transparent 70%)!important}
+header,footer,.gmain{background:#000!important;border-color:#262626!important}
+.card,.stat,.mcard,.authcard,.q{background:#0e0e0e!important;border-color:#262626!important}
+.authgate,#view-home .hero{background:#000!important}
+textarea,select,input:not([type=checkbox]):not([type=radio]){background:#080808!important;border-color:#333!important}
+.btn:not(.ghost),.nv.act,.chip.act,.opt.sel{background:#ff7a1a!important;border-color:#ff7a1a!important;color:#000!important}
+.btn{box-shadow:none!important;transition:transform .15s}.btn:active{transform:scale(.96)}
+.btn.ghost{color:#8fd8f5!important;border-color:#8fd8f5!important}
+.stat b,.grad{color:#ff7a1a!important}.stat:before{background:#8fd8f5!important}
+.card:hover,.stat:hover{border-color:#ff7a1a!important}
+
+/* أنيميشن أهدى: خلفية خفيفة لا تنافس المحتوى */
+#bgLogo>div{opacity:1!important}#bgLogo canvas{opacity:.5!important}
+#bgLogo .mk-logo{opacity:.17!important}
+#bgLogo .bar-s{transform-box:fill-box;transform-origin:center;animation:sadakSoundWave 1.05s ease-in-out infinite}
+#bgLogo .bar-s:nth-of-type(2){animation-delay:-.55s}#bgLogo .bar-s:nth-of-type(3){animation-delay:-.25s}
+
+/* الواجهة الرئيسية الجديدة */
+#view-home .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:32px;align-items:center;max-width:none;border:0!important;padding:24px 0 36px}
+#view-home .hero:after{display:none}
+.echo{display:grid;justify-items:center;gap:14px}
+.echo-ring{position:relative;width:min(300px,76vw);aspect-ratio:1;display:grid;place-items:center}
+.echo-ring i{position:absolute;left:50%;top:50%;width:5px;height:26px;margin:-13px 0 0 -2.5px;border-radius:5px;background:#ff7a1a;transform:rotate(var(--r)) translateY(-118px) scaleY(var(--s,.4));transition:transform .09s linear}
+.echo-ring i:nth-of-type(4n){background:#8fd8f5}
+.echo button{width:150px;height:150px;border-radius:50%;border:2px solid #ff7a1a;background:#0e0e0e;color:#fff;font:800 17px inherit;font-family:inherit;cursor:pointer}
+.echo button[aria-pressed=true]{background:#ff7a1a;color:#000}
+.echo button:focus-visible{outline:3px solid #8fd8f5;outline-offset:4px}
+.echo p{margin:0;color:#adadad;font-size:13px;text-align:center;min-height:1.8em}
+@media(max-width:760px){#view-home .hero{grid-template-columns:1fr}.echo-ring{width:264px}.echo-ring i{transform:rotate(var(--r)) translateY(-108px) scaleY(var(--s,.4))}}
+
+/* اللوجو الجديد داخل الرسائل */
+#toast,#mMsg:not(:empty){border-color:#ff7a1a!important;background-color:#0e0e0e!important;color:#fff!important}
+#toast::before,#mMsg:not(:empty)::before{content:"";display:inline-block;flex:none;width:30px;height:30px;margin-inline-end:10px;vertical-align:middle;background:url(logo.svg) center/contain no-repeat;animation:sadakDot 1.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){#bgLogo .bar-s,#toast::before,#mMsg::before{animation:none!important}}

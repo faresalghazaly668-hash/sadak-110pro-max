@@ -1,0 +1,69 @@
+/* SADAK — Midnight Cyber: site-wide electric blue identity */
+:root{
+ --bg:#070b16!important;--card:#0d1527!important;--line:#1d3558!important;
+ --txt:#f2f7ff!important;--mut:#9aacc8!important;
+ --a1:#168bff!important;--a2:#35dcff!important;
+ --ok:#35dcff!important;--warn:#ffc86b!important;--bad:#ff718b!important;
+ --cyber:#168bff;--cyber-glow:#35dcff;
+}
+html,body{background:#070b16!important;color:#f2f7ff!important}
+body{background-image:radial-gradient(ellipse at 12% 0%,rgba(22,139,255,.16),transparent 38%),radial-gradient(ellipse at 88% 26%,rgba(53,220,255,.09),transparent 32%),linear-gradient(180deg,#070b16,#080e1b 55%,#070b16)!important}
+header{background:rgba(7,11,22,.93)!important;border-bottom:1px solid #1d3558!important;box-shadow:0 8px 30px rgba(0,0,0,.28)!important}
+footer,.gmain{background:rgba(7,11,22,.94)!important;border-color:#1d3558!important}
+.card,.stat,.mcard,.authcard,.q{background:linear-gradient(145deg,rgba(15,27,49,.97),rgba(10,18,34,.98))!important;border:1px solid #1d3558!important;color:#f2f7ff!important;box-shadow:0 12px 32px rgba(0,0,0,.2)!important}
+.card:hover,.stat:hover,.excard:hover,.wk:hover{border-color:rgba(53,220,255,.65)!important;box-shadow:0 14px 36px rgba(0,130,255,.12)!important}
+.logo,.alogo,.auth-brand-name,.auth-heading,h1,h2,h3{color:#f2f7ff!important}
+.logo .mk-logo,.alogo .mk-logo,.auth-logo-svg{filter:drop-shadow(0 0 10px rgba(53,220,255,.42))!important}
+.auth-logo-ring{background:linear-gradient(145deg,#0e1d36,#101b30)!important;border:1px solid rgba(53,220,255,.5)!important;box-shadow:0 0 34px rgba(22,139,255,.18)!important}
+.authgate{background:radial-gradient(ellipse at 20% 10%,rgba(22,139,255,.2),transparent 40%),#070b16!important}
+.authcard{background:linear-gradient(145deg,#101d34,#0b1425)!important;border-color:#25466e!important}
+.auth-brand-tag,.auth-sub,.auth-lbl,.mut,.hint,.stat span{color:#9aacc8!important}
+.btn:not(.ghost),.nv.act,.chip.act,.opt.sel{background:linear-gradient(120deg,#0875f5,#18baff)!important;border:1px solid #35dcff!important;color:#031020!important;box-shadow:0 0 18px rgba(22,139,255,.2)!important}
+.btn:not(.ghost):hover{background:linear-gradient(120deg,#168bff,#35dcff)!important;box-shadow:0 0 24px rgba(53,220,255,.3)!important}
+.btn.ghost{background:rgba(22,139,255,.045)!important;color:#9feeff!important;border-color:#28608e!important;box-shadow:none!important}
+.btn.ghost:hover{background:rgba(22,139,255,.14)!important;border-color:#35dcff!important}
+.nv{color:#b7c9e3!important}.nv:hover{background:rgba(22,139,255,.12)!important;color:#fff!important}
+.tag{background:rgba(22,139,255,.1)!important;color:#9feeff!important;border-color:rgba(53,220,255,.25)!important}
+.tag.pri{background:rgba(22,139,255,.15)!important;color:#b8dcff!important;border-color:#28608e!important}
+.tag.ok{background:rgba(53,220,255,.1)!important;color:#8eeeff!important;border-color:rgba(53,220,255,.3)!important}
+.grad,.stat b{color:#35dcff!important;-webkit-text-fill-color:#35dcff!important}
+.bar{background:#1b2a43!important}.bar>i,.meter{background:linear-gradient(90deg,#0875f5,#35dcff)!important}
+.ring .bgc{stroke:#1d3558!important}.ring .fgc{stroke:#35dcff!important}
+.q,textarea,select,input:not([type=checkbox]):not([type=radio]){background:#091326!important;color:#f2f7ff!important;border-color:#24466d!important}
+textarea:focus,select:focus,input:focus{outline:2px solid rgba(53,220,255,.22)!important;border-color:#35dcff!important}
+.opt,.chip{background:#101d32!important;color:#c2d5ef!important;border-color:#24466d!important}
+.opt.sel,.chip.act{background:linear-gradient(120deg,#0875f5,#18baff)!important;color:#031020!important;border-color:#35dcff!important}
+#view-assess>.card:first-child,#view-match>.card:first-of-type,#view-exer .imp,#view-aieval>.card:first-child,#view-cam .camgrid>.card:first-child{background:linear-gradient(135deg,#10294a,#0d172b)!important;color:#f2f7ff!important;border:1px solid #245687!important}
+#view-assess>.card:first-child h2,#view-assess>.card:first-child .mut,#view-match>.card:first-of-type h3,#view-match>.card:first-of-type p,#view-exer .imp h3,#view-exer .imp .mut,#view-exer .imp .hint{color:#f2f7ff!important}
+#view-home .hero{background:linear-gradient(125deg,rgba(12,37,70,.96),rgba(11,22,42,.97))!important;border:1px solid rgba(53,220,255,.32)!important;color:#f2f7ff!important;box-shadow:0 18px 55px rgba(0,75,170,.14)!important}
+#view-home .hero .tag{background:rgba(53,220,255,.1)!important;color:#a8f3ff!important;border-color:rgba(53,220,255,.3)!important}
+#view-home .hero:after{color:#35dcff!important}
+#view-plan>.card:first-child,#smartNextCard,#aiApiConfig,#view-track #skillBreakdownCard{background:#0d192d!important;border-color:#24466d!important}
+#view-plan #planBar{background:linear-gradient(90deg,#0875f5,#35dcff)!important}
+#certList>.card,#certList>div{background:linear-gradient(145deg,#10213b,#0c1729)!important;border-color:#28608e!important}
+#view-cam video#cam{background:#030914!important;border-color:#28608e!important}
+#view-cam .fillbtn{background:rgba(22,139,255,.14)!important;color:#b5efff!important;border-color:#28608e!important}
+#view-aieval .chips .tag{background:rgba(22,139,255,.13)!important;color:#a8eaff!important;border-color:#28608e!important}
+#view-aieval #aiLive,#view-aieval #aiTranslated{background:#091326!important;color:#d9eaff!important;border-color:#24466d!important}
+#view-match #mRoom{background:#0a1830!important;border-color:#24466d!important}
+#scrollProgress{background:linear-gradient(90deg,#0875f5,#35dcff)!important;box-shadow:0 0 12px rgba(53,220,255,.35)!important}
+#pointerGlow{background:radial-gradient(circle,rgba(53,220,255,.12),transparent 70%)!important}
+#bgLogo{z-index:0!important;opacity:1!important;pointer-events:none!important}
+#bgLogo>div{opacity:.48!important}
+#bgLogo .mk-logo{opacity:.09!important;filter:drop-shadow(0 0 22px rgba(53,220,255,.24))!important}
+#bgLogo i{border-color:#168bff!important}#bgLogo i:nth-child(2){border-color:#35dcff!important}
+#bgLogo canvas{opacity:.58!important}
+body>*:not(#bgLogo),div:where(#sadak-app)>*:not(#bgLogo){position:relative;z-index:1}
+#splash{background:radial-gradient(circle at 50% 35%,rgba(22,139,255,.24),rgba(7,11,22,.98) 72%)!important}
+#splash b{background:linear-gradient(90deg,#168bff,#35dcff)!important;background-clip:text!important;-webkit-background-clip:text!important}
+#sadakBurst .burst-bg{background:radial-gradient(circle at 50% 45%,rgba(22,139,255,.22),rgba(7,11,22,.9) 70%)!important}
+#sadakBurst .burst-ring{border-color:rgba(53,220,255,.72)!important}
+#sadakBurst .burst-ring:nth-child(2){border-color:rgba(22,139,255,.8)!important}
+#sadakBurst .burst-sub{color:#c5f7ff!important;border-color:rgba(53,220,255,.38)!important}
+#toast,#mMsg:not(:empty){border-color:rgba(53,220,255,.62)!important;background:linear-gradient(110deg,rgba(11,25,48,.98),rgba(7,15,31,.98))!important;color:#f4fbff!important;box-shadow:0 10px 34px rgba(0,110,255,.22),0 0 0 1px rgba(53,220,255,.08)!important}
+#toast::before,#mMsg:not(:empty)::before{content:"";display:inline-block;flex:none;width:34px;height:34px;margin-inline-end:11px;vertical-align:middle;background:url(logo.svg) center/contain no-repeat;filter:drop-shadow(0 0 8px rgba(53,220,255,.65));animation:cyberLogoPulse 1.25s ease-in-out infinite}
+@keyframes cyberLogoPulse{0%,100%{transform:scale(.9) rotate(-5deg);filter:drop-shadow(0 0 4px rgba(53,220,255,.35))}50%{transform:scale(1.12) rotate(5deg);filter:drop-shadow(0 0 13px rgba(53,220,255,.9))}}
+#evResult{animation:cyberResultIn .42s cubic-bezier(.2,.8,.2,1) both}
+#evResult>.card{border-color:rgba(53,220,255,.4)!important;box-shadow:0 12px 36px rgba(0,115,255,.12)!important}
+@keyframes cyberResultIn{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#bgLogo *,#toast::before,#mMsg::before,#evResult{animation:none!important}}
